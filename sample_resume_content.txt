@@ -1,0 +1,27 @@
+John Doe
+Software Engineer
+Email: john.doe@example.com
+Phone: (123) 456-7890
+
+Summary
+Passionate Software Engineer with 4 years of experience developing scalable web applications. Proficient in full-stack development and cloud deployments.
+
+Experience
+Backend Developer
+ABC Tech, San Francisco
+- Developed scalable microservices using Python and Flask.
+- Integrated PostgreSQL and MongoDB databases, improving query performance by 20%.
+- Deployed applications using Docker and AWS.
+
+Frontend Developer
+XYZ Solutions, New York
+- Built dynamic user interfaces using React and Tailwind CSS.
+- Collaborated with UX designers to improve user experience.
+
+Education
+Bachelor of Science in Computer Science
+University of Technology
+Graduated: 2020
+
+Skills
+Python, Flask, React, JavaScript, HTML, CSS, SQL, PostgreSQL, MongoDB, Docker, AWS, Git, Machine Learning.

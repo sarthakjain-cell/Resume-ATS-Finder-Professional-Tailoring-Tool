@@ -1,0 +1,11 @@
+We are looking for a Software Engineer to build and maintain our web applications. You will work with the team to develop scalable backends and modern frontends.
+
+Requirements:
+- 3+ years of experience in Software Engineering.
+- Strong proficiency in Python, Flask, or Django.
+- Experience with frontend frameworks like React or Vue.
+- Good understanding of databases like PostgreSQL and MongoDB.
+- Knowledge of Docker and CI/CD pipelines.
+- Experience with Cloud platforms (AWS or GCP).
+- Understanding of Machine Learning concepts is a plus.
+- Excellent problem-solving skills and teamwork.

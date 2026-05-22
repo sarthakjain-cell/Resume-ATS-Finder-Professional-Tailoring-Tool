@@ -1,0 +1,11 @@
+Flask
+Flask-CORS
+pdfplumber
+scikit-learn
+spacy
+nltk
+werkzeug
+python-dotenv
+numpy
+pandas
+gunicorn
