@@ -191,7 +191,7 @@ If an interviewer asks you about this project, here is how to explain your techn
 ### Q3: Why did you choose spaCy over basic string splitting?
 > **Answer:** Normal string matching fails when words have slightly different endings (e.g., "managing" vs "managed", or "databases" vs "database"). I integrated **spaCy's lemmatizer** to clean raw text down to its base semantic lemma. This ensures tenses and pluralizations match perfectly, dramatically improving classification accuracy.
 
----
+## 📄 License & Intellectual Property
+This project is a personal proprietary codebase created and owned by **Sarthak Jain**. All rights reserved. 
 
-## 📄 License
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+Feel free to explore, clone, and review this repository for placement evaluations, recruitment discussions, or educational study. However, unauthorized duplication, redistribution, publishing, or commercial usage of this source code is strictly prohibited without explicit permission.
